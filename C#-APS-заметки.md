@@ -15,3 +15,7 @@
 [Пошаговое руководство. Создание базовой веб-страницы с разделением кода в Visual Studio](https://msdn.microsoft.com/ru-ru/library/kxbhbb82(v=vs.100).aspx)  
 
 [Подготовка к отладке: веб-приложения ASP.NET](https://msdn.microsoft.com/ru-ru/library/51y1873s.aspx)
+
+https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/introduction/getting-started    
+https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/introduction/adding-a-controller  
+
