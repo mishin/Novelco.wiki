@@ -9,3 +9,7 @@ Error	CS0246	The type or namespace name 'PdfLoadedDocument' could not be found (
 есть шикарный тьюториал
 
 [Creating a Syncfusion MVC Application](https://help.syncfusion.com/aspnetmvc-classic/getting-started)  
+
+[Manually Configure a Basic MVC Razor Application](https://help.syncfusion.com/aspnetmvc-classic/gauge/how-to/manually-configure-a-basic-mvc-razor-application)  
+
+https://help.syncfusion.com/aspnetmvc-classic/gauge/how-to/manually-configure-a-basic-mvc-razor-application
