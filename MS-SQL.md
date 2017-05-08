@@ -1,0 +1,1 @@
+[SQL Практикум. Урок 1. Создание базы данных в MS SQL ](https://www.youtube.com/watch?v=Xux3_o2bImY)  
